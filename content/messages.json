@@ -1,0 +1,1414 @@
+{
+  "zh-TW": {
+    "locale": "zh-TW",
+    "languageName": "繁體中文",
+    "brand": {
+      "name": "兔子接案所",
+      "tagline": "設計與工程協作的接案所",
+      "homeLabel": "兔子接案所首頁"
+    },
+    "metadata": {
+      "title": "兔子接案所｜設計與工程，一起完成",
+      "description": "由主理人、設計師與工程師協作，從需求整理、多語網站到數位工具，一起把想法做成清楚好用的成果。",
+      "socialTitle": "兔子接案所｜設計與工程，一起完成",
+      "socialDescription": "由主理人、設計師與工程師協作，從需求整理、多語網站到數位工具，一起把想法做成清楚好用的成果。"
+    },
+    "navigation": {
+      "services": "服務",
+      "work": "作品",
+      "process": "合作方式",
+      "faq": "常見問題",
+      "contact": "聊聊需求",
+      "languageLabel": "切換語言",
+      "menuLabel": "開啟導覽選單",
+      "closeMenuLabel": "關閉導覽選單",
+      "primaryLabel": "主要導覽",
+      "mobileLabel": "手機導覽",
+      "team": "合作夥伴"
+    },
+    "accessibility": {
+      "skipToContent": "跳到主要內容",
+      "mainContent": "主要內容",
+      "sectionNavigation": "頁面區段導覽",
+      "externalLink": "開啟外部網站",
+      "opensNewTab": "另開分頁",
+      "currentLanguage": "目前語言",
+      "expandQuestion": "展開回答",
+      "collapseQuestion": "收起回答",
+      "backToTop": "回到頁面頂端",
+      "decorativePreview": "作品示意畫面",
+      "contactGroupLink": "加入 Telegram 需求討論群組（多人群組，另開分頁）"
+    },
+    "hero": {
+      "eyebrow": "設計與工程協作的接案所",
+      "title": "好理解的網站，\n好操作的工具。",
+      "description": "我們結合設計與工程，打造介紹服務的網站、管理日常工作的工具，以及減少重複操作的流程。先一起整理想解決的問題，再把每一步做清楚。",
+      "primaryCta": "看看能做什麼",
+      "secondaryCta": "瀏覽作品",
+      "note": "還沒有完整規格也沒關係，先從你想改善的一件事開始。",
+      "highlights": [
+        "從使用者需求開始",
+        "重視手機與鍵盤操作",
+        "把多語系一起規劃"
+      ],
+      "visualLabel": "從需求到清楚可用的介面",
+      "visualSteps": [
+        "整理需求",
+        "規劃操作",
+        "做成工具"
+      ],
+      "visualCaption": "讓每一步，都有清楚的下一步。"
+    },
+    "services": {
+      "eyebrow": "從你的需求出發",
+      "title": "你現在最想改善什麼？",
+      "description": "不需要先選技術。從你希望使用者完成的事情開始。",
+      "items": [
+        {
+          "id": "websites",
+          "number": "01",
+          "title": "讓客戶看懂你的服務",
+          "description": "把服務內容、作品與聯絡方式整理清楚，讓第一次來的人知道下一步怎麼做。",
+          "deliverables": [
+            "形象與服務網站",
+            "作品集與介紹頁",
+            "多語系網站"
+          ],
+          "example": "適合：想建立網路門面，或重新整理現有網站。",
+          "cta": "看看網站作品"
+        },
+        {
+          "id": "tools",
+          "number": "02",
+          "title": "讓日常工作更好管理",
+          "description": "把分散的資訊集中起來，讓查詢、更新與追蹤更順手。",
+          "deliverables": [
+            "管理後台",
+            "資料儀表板",
+            "內容與查詢工具"
+          ],
+          "example": "適合：資料散落各處，或日常操作需要太多步驟。",
+          "cta": "看看工具作品"
+        },
+        {
+          "id": "automation",
+          "number": "03",
+          "title": "讓重複工作少一點",
+          "description": "釐清每次都在做的步驟，找出適合交給工具處理的部分。",
+          "deliverables": [
+            "訊息機器人",
+            "通知與工作流程",
+            "資料整理與系統串接"
+          ],
+          "example": "適合：經常複製資料、手動通知，或在不同工具之間來回。",
+          "cta": "聊聊目前的流程"
+        }
+      ],
+      "unsureTitle": "不知道該從哪裡開始？",
+      "unsureDescription": "描述你現在怎麼做，以及哪一步最花時間，就能開始討論。",
+      "unsureCta": "聊聊需求"
+    },
+    "work": {
+      "eyebrow": "作品選集",
+      "title": "看看實際做過的東西。",
+      "description": "從網站到私人內容工具，再到互動作品。每件作品都從不同的使用情境出發。",
+      "publicLabel": "可公開瀏覽",
+      "privateLabel": "未提供公開試用",
+      "independentLabel": "自主作品",
+      "aboutLabel": "作品介紹",
+      "focusLabel": "作品方向",
+      "visitLabel": "開啟作品網站",
+      "discussLabel": "聊聊類似需求",
+      "previewLabel": "概念示意，非實際產品截圖",
+      "items": [
+        {
+          "id": "seaside-stay",
+          "title": "Seaside Stay",
+          "subtitle": "海濱住宿網站",
+          "category": "服務網站",
+          "status": "可公開瀏覽",
+          "description": "以住宿服務為主題的網站作品。透過公開頁面，了解服務介紹與內容呈現的方式。",
+          "focus": [
+            "服務介紹",
+            "網站內容",
+            "瀏覽體驗"
+          ],
+          "projectType": "公開網站作品",
+          "url": "https://stay.example.com",
+          "cta": "開啟作品網站",
+          "secondaryCta": "聊聊類似需求",
+          "imageAlt": "Seaside Stay 住宿網站的作品預覽",
+          "illustrationAlt": "以住宿介紹與風景卡片呈現的網站概念示意"
+        },
+        {
+          "id": "private-reading-room",
+          "title": "私人閱讀室",
+          "subtitle": "Private Reading Room",
+          "category": "私人內容工具",
+          "status": "未提供公開試用",
+          "description": "以私人內容與閱讀情境為核心的工具專案。可作為內容工具與專屬工作空間的討論起點。",
+          "focus": [
+            "私人內容",
+            "閱讀情境",
+            "工具介面"
+          ],
+          "projectType": "工具專案",
+          "url": null,
+          "cta": "聊聊類似需求",
+          "secondaryCta": "聊聊類似需求",
+          "imageAlt": "私人閱讀室內容工具的作品預覽",
+          "illustrationAlt": "以書目與閱讀欄位呈現的私人內容工具概念示意"
+        },
+        {
+          "id": "luma-garden",
+          "title": "微光野境",
+          "subtitle": "Luma Garden",
+          "category": "聲音互動作品",
+          "status": "未提供公開試用",
+          "description": "自主製作的離線聲音互動作品，探索聲音、視覺與操作之間的關係。",
+          "focus": [
+            "離線使用",
+            "聲音互動",
+            "視覺探索"
+          ],
+          "projectType": "自主作品",
+          "url": null,
+          "cta": "聊聊互動體驗",
+          "secondaryCta": "聊聊互動體驗",
+          "imageAlt": "微光野境聲音互動作品的預覽",
+          "illustrationAlt": "以光點與聲波呈現的聲音互動概念示意"
+        }
+      ],
+      "note": "沒有公開試用入口的作品，可先從你的使用情境討論。"
+    },
+    "approach": {
+      "eyebrow": "把體驗放進每個細節",
+      "title": "讓人知道下一步，\n也知道為什麼。",
+      "items": [
+        {
+          "title": "先把資訊說清楚",
+          "description": "讓使用者快速找到需要的內容，理解可以做什麼。"
+        },
+        {
+          "title": "讓操作自然順手",
+          "description": "重視手機、鍵盤操作與清楚的畫面回饋。"
+        },
+        {
+          "title": "讓不同語言都好用",
+          "description": "把文字、排版、切換與提示一起納入多語系規劃。"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "合作方式",
+      "title": "把不確定的想法，\n一步步說清楚。",
+      "description": "我們先一起確認需求與範圍，再由設計與工程協作推進，在約定的節點檢視進度。",
+      "steps": [
+        {
+          "number": "01",
+          "title": "先說說你的情境",
+          "description": "你想服務誰、目前怎麼做，以及最想改善什麼。"
+        },
+        {
+          "number": "02",
+          "title": "一起確認範圍",
+          "description": "整理必要功能、內容需求、預算與時程，再決定先完成哪些事情。"
+        },
+        {
+          "number": "03",
+          "title": "確認方向，再進入製作",
+          "description": "透過頁面與操作流程確認方向，再由設計師與工程師協作製作，在約定的節點一起檢視成果。"
+        },
+        {
+          "number": "04",
+          "title": "驗收與交接",
+          "description": "依約定項目檢查成果，整理使用與維護所需資訊。"
+        }
+      ],
+      "note": "費用、交付內容與後續維護方式，會在開始前確認。"
+    },
+    "faq": {
+      "eyebrow": "常見問題",
+      "title": "你可能正在想。",
+      "description": "先把合作前常遇到的疑問說清楚。",
+      "items": [
+        {
+          "id": "starting",
+          "question": "還沒有完整想法，也可以詢問嗎？",
+          "answer": "可以。先描述你的業務、目前的做法，以及最困擾的一件事。不需要先寫好技術規格。"
+        },
+        {
+          "id": "content",
+          "question": "可以協助整理網站內容嗎？",
+          "answer": "可以一起梳理服務、頁面順序與使用者路徑。文案、圖片與其他素材的製作範圍，會在需求討論時確認。"
+        },
+        {
+          "id": "languages",
+          "question": "可以做不同語言的網站嗎？",
+          "answer": "可以。會依受眾規劃語言切換、內容結構與畫面排版，並確認各語言需要涵蓋的頁面、翻譯方式與審閱責任。"
+        },
+        {
+          "id": "estimate",
+          "question": "費用與時間怎麼估算？",
+          "answer": "需要先了解功能、頁面、素材準備情況與串接需求，再提出範圍與估算。若有預算或上線時間，也可以一開始就提出。"
+        },
+        {
+          "id": "existing",
+          "question": "已有網站，也能協助改善嗎？",
+          "answer": "可以先討論想改善的地方。是否適合沿用現有系統，需要了解目前的網站與使用方式後再確認。"
+        },
+        {
+          "id": "maintenance",
+          "question": "完成後可以繼續維護嗎？",
+          "answer": "後續修改、維護內容與費用會另外確認，讓交付後的責任與安排清楚。"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "從一段對話開始",
+      "title": "一起聊聊，你想改善的那一步。",
+      "description": "不用先把所有事情想清楚。告訴我們你在做什麼、希望誰使用，以及現在卡在哪裡，我們一起整理下一步。",
+      "primaryCta": "加入需求討論群組",
+      "secondaryCta": "複製需求範本",
+      "groupUrl": "https://t.me/YOUR_GROUP_INVITE",
+      "groupLabel": "Telegram 多人群組",
+      "groupNotice": "這是多人群組，其他成員可能看見你的訊息。先分享需求概況即可，請勿張貼密碼、金鑰或私人資料。",
+      "groupActionHint": "按下按鈕會開啟群組邀請頁，你可以自行決定是否加入。",
+      "templateTitle": "不知道怎麼開頭？",
+      "templateDescription": "複製這份簡短範本，填好後自行貼到群組。",
+      "template": "我正在做：\n希望改善的事情：\n主要使用者是：\n現有網站或參考畫面：\n希望完成的時間／預算範圍（可選）：",
+      "templateFields": [
+        "我正在做",
+        "希望改善的事情",
+        "主要使用者是",
+        "現有網站或參考畫面",
+        "希望完成的時間／預算範圍（可選）"
+      ],
+      "copied": "需求範本已複製",
+      "copiedDescription": "填好後，請自行貼到群組。這個動作不會送出訊息。",
+      "copyFailed": "無法自動複製，請選取下方文字手動複製。",
+      "copyFallbackLabel": "可手動選取的需求範本",
+      "privacyNote": "請只提供你願意在群組中分享的資訊。"
+    },
+    "footer": {
+      "description": "讓網站說清楚，讓工具好使用。",
+      "backToTop": "回到頂端",
+      "languageLabel": "網站語言",
+      "copyright": "兔子接案所",
+      "groupLink": "需求討論群組",
+      "credit": "網站・工具・工作流程"
+    },
+    "states": {
+      "loading": "載入中",
+      "error": "暫時無法完成，請稍後再試。",
+      "unavailable": "目前未提供公開入口",
+      "close": "關閉",
+      "retry": "再試一次",
+      "selected": "已選取",
+      "languageChanged": "已切換為繁體中文"
+    },
+    "team": {
+      "eyebrow": "一起把事情做好",
+      "title": "設計與工程，\n從同一個問題開始。",
+      "description": "我們是一個由設計師與工程師協作的接案所。從需求整理、介面設計到功能實作，一起把想法做成清楚、好用的網站與工具。",
+      "founder": {
+        "name": "主理人",
+        "role": "需求規劃與產品體驗",
+        "bio": [
+          "我參與的專案涵蓋旅宿網站、多語系使用體驗、私人閱讀工具與工作流程。我習慣先了解你想解決什麼、誰會使用，以及現在卡在哪一步，再整理適合的做法。",
+          "在合作中，我負責把需求與優先順序說清楚，和設計師、工程師一起確認方向。我也重視實際操作、驗收與後續維護，讓作品完成後，仍然容易理解與使用。"
+        ],
+        "tags": [
+          "需求梳理",
+          "使用體驗",
+          "交付與維護"
+        ]
+      },
+      "functionLabel": "協作職能",
+      "functionDescription": "依專案需求，由團隊共同承接以下工作。",
+      "functions": [
+        {
+          "id": "design",
+          "entryType": "function",
+          "isPerson": false,
+          "name": "設計協作",
+          "description": "把品牌、內容與操作需求整理成清楚的介面。"
+        },
+        {
+          "id": "engineering",
+          "entryType": "function",
+          "isPerson": false,
+          "name": "工程協作",
+          "description": "實作功能、串接系統，整理驗收與技術交接所需資訊。"
+        }
+      ],
+      "memberLabel": "團隊成員",
+      "note": "我們會依專案需求，安排適合的合作成員與分工。",
+      "engineer": {
+        "name": "工程夥伴",
+        "role": "工程師",
+        "bio": null,
+        "tags": []
+      }
+    }
+  },
+  "en": {
+    "locale": "en",
+    "languageName": "English",
+    "brand": {
+      "name": "Rabbit Studio",
+      "tagline": "A collaborative design and engineering studio",
+      "homeLabel": "Rabbit Studio home"
+    },
+    "metadata": {
+      "title": "Rabbit Studio | Design and engineering, together",
+      "description": "A collaborative studio bringing designers and engineers together for multilingual websites, digital tools and workflows. We shape the brief and build around your needs.",
+      "socialTitle": "Rabbit Studio | Design and engineering, together",
+      "socialDescription": "A collaborative studio bringing designers and engineers together for multilingual websites, digital tools and workflows. We shape the brief and build around your needs."
+    },
+    "navigation": {
+      "services": "Services",
+      "work": "Work",
+      "process": "Process",
+      "faq": "FAQ",
+      "contact": "Talk about your project",
+      "languageLabel": "Change language",
+      "menuLabel": "Open navigation menu",
+      "closeMenuLabel": "Close navigation menu",
+      "primaryLabel": "Main navigation",
+      "mobileLabel": "Mobile navigation",
+      "team": "Team"
+    },
+    "accessibility": {
+      "skipToContent": "Skip to main content",
+      "mainContent": "Main content",
+      "sectionNavigation": "Page sections",
+      "externalLink": "Open external website",
+      "opensNewTab": "Opens in a new tab",
+      "currentLanguage": "Current language",
+      "expandQuestion": "Show answer",
+      "collapseQuestion": "Hide answer",
+      "backToTop": "Back to top",
+      "decorativePreview": "Project illustration",
+      "contactGroupLink": "Join the Telegram project discussion group (shared group, opens in a new tab)"
+    },
+    "hero": {
+      "eyebrow": "A collaborative design and engineering studio",
+      "title": "Clear websites.\nEasy-to-use tools.",
+      "description": "We bring design and engineering together to build websites that explain your services, tools that organize daily work, and workflows that reduce repetitive tasks. We start with the problem and make each step clear.",
+      "primaryCta": "Explore services",
+      "secondaryCta": "View work",
+      "note": "You do not need a finished brief. Start with one thing you would like to improve.",
+      "highlights": [
+        "Start with user needs",
+        "Consider mobile and keyboard use",
+        "Plan for multiple languages"
+      ],
+      "visualLabel": "From a need to a clear, usable interface",
+      "visualSteps": [
+        "Understand the need",
+        "Plan the interaction",
+        "Build the tool"
+      ],
+      "visualCaption": "A clear next step, at every step."
+    },
+    "services": {
+      "eyebrow": "Start with what you need",
+      "title": "What would you like to improve?",
+      "description": "You do not need to choose the technology first. Start with what people need to accomplish.",
+      "items": [
+        {
+          "id": "websites",
+          "number": "01",
+          "title": "Help customers understand your service",
+          "description": "Bring your services, work, and contact details into a clear website, so new visitors know what to do next.",
+          "deliverables": [
+            "Business and service websites",
+            "Portfolios and landing pages",
+            "Multilingual websites"
+          ],
+          "example": "For a new online presence or a clearer existing website.",
+          "cta": "Explore website work"
+        },
+        {
+          "id": "tools",
+          "number": "02",
+          "title": "Make everyday work easier to manage",
+          "description": "Bring scattered information together, making it easier to find, update, and follow up.",
+          "deliverables": [
+            "Admin interfaces",
+            "Data dashboards",
+            "Content and search tools"
+          ],
+          "example": "For information spread across tools or tasks that take too many steps.",
+          "cta": "Explore tool projects"
+        },
+        {
+          "id": "automation",
+          "number": "03",
+          "title": "Spend less time on repetitive tasks",
+          "description": "Look at the steps you repeat and identify where a tool can help.",
+          "deliverables": [
+            "Messaging bots",
+            "Notifications and workflows",
+            "Data processing and integrations"
+          ],
+          "example": "For repeated copy-and-paste work, manual notifications, or switching between tools.",
+          "cta": "Discuss your workflow"
+        }
+      ],
+      "unsureTitle": "Not sure where to start?",
+      "unsureDescription": "Describe how you work today and which step takes the most time. That is enough to start a conversation.",
+      "unsureCta": "Talk about your project"
+    },
+    "work": {
+      "eyebrow": "Selected work",
+      "title": "Explore selected projects.",
+      "description": "A service website, a private content tool, and an interactive experiment. Each begins with a different way people use digital products.",
+      "publicLabel": "Public website",
+      "privateLabel": "No public demo",
+      "independentLabel": "Independent project",
+      "aboutLabel": "About the project",
+      "focusLabel": "Project focus",
+      "visitLabel": "Visit website",
+      "discussLabel": "Discuss a similar project",
+      "previewLabel": "Concept illustration, not a product screenshot",
+      "items": [
+        {
+          "id": "seaside-stay",
+          "title": "Seaside Stay",
+          "subtitle": "A seaside hospitality website",
+          "category": "Service website",
+          "status": "Public website",
+          "description": "A website centered on a hospitality service. Browse the public site to see its approach to presenting the service and its content.",
+          "focus": [
+            "Service presentation",
+            "Website content",
+            "Browsing experience"
+          ],
+          "projectType": "Public website project",
+          "url": "https://stay.example.com",
+          "cta": "Visit website",
+          "secondaryCta": "Discuss a similar project",
+          "imageAlt": "Preview of the Seaside Stay hospitality website",
+          "illustrationAlt": "A website concept illustration with hospitality information and landscape cards"
+        },
+        {
+          "id": "private-reading-room",
+          "title": "Private Reading Room",
+          "subtitle": "A tool for private content",
+          "category": "Private content tool",
+          "status": "No public demo",
+          "description": "A tool project centered on private content and reading. A starting point for discussing content tools and dedicated workspaces.",
+          "focus": [
+            "Private content",
+            "Reading experience",
+            "Tool interfaces"
+          ],
+          "projectType": "Tool project",
+          "url": null,
+          "cta": "Discuss a similar project",
+          "secondaryCta": "Discuss a similar project",
+          "imageAlt": "Preview of the Private Reading Room content tool",
+          "illustrationAlt": "A private content tool concept illustration with a reading list and reading pane"
+        },
+        {
+          "id": "luma-garden",
+          "title": "Luma Garden",
+          "subtitle": "An offline sound experience",
+          "category": "Interactive sound project",
+          "status": "No public demo",
+          "description": "An independent offline sound project exploring the relationship between sound, visuals, and interaction.",
+          "focus": [
+            "Offline use",
+            "Sound interaction",
+            "Visual exploration"
+          ],
+          "projectType": "Independent project",
+          "url": null,
+          "cta": "Discuss an interactive experience",
+          "secondaryCta": "Discuss an interactive experience",
+          "imageAlt": "Preview of the Luma Garden sound experience",
+          "illustrationAlt": "A sound interaction concept illustration with points of light and sound waves"
+        }
+      ],
+      "note": "For projects without a public demo, we can start by discussing your own use case."
+    },
+    "approach": {
+      "eyebrow": "Care in the details",
+      "title": "Make the next step clear.\nAnd the reason, too.",
+      "items": [
+        {
+          "title": "Make information easy to understand",
+          "description": "Help people find what they need and understand what they can do."
+        },
+        {
+          "title": "Make interactions feel natural",
+          "description": "Consider mobile layouts, keyboard use, and clear feedback."
+        },
+        {
+          "title": "Make every language usable",
+          "description": "Plan content, layouts, language switching, and interface messages together."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "Give an early idea\na clear direction.",
+      "description": "We agree on your needs and scope together, then bring design and engineering into the work, with reviews at agreed milestones.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Share your situation",
+          "description": "Who is it for, how do you work today, and what would you most like to improve?"
+        },
+        {
+          "number": "02",
+          "title": "Define the scope together",
+          "description": "Review essential features, content, budget, and timing, then decide what to build first."
+        },
+        {
+          "number": "03",
+          "title": "Review the direction, then build",
+          "description": "We use page layouts and user flows to agree on the direction. Designers and engineers then build together, with shared reviews at agreed milestones."
+        },
+        {
+          "number": "04",
+          "title": "Review and hand over",
+          "description": "Check the result against the agreed scope and organize the information needed to use and maintain it."
+        }
+      ],
+      "note": "Fees, deliverables, and maintenance arrangements are agreed before work begins."
+    },
+    "faq": {
+      "eyebrow": "Common questions",
+      "title": "A few things you might be wondering.",
+      "description": "Clear answers before we start a conversation.",
+      "items": [
+        {
+          "id": "starting",
+          "question": "Can I get in touch without a finished brief?",
+          "answer": "Yes. Tell us about your work, how things run today, and the one thing that causes the most friction. You do not need a technical specification."
+        },
+        {
+          "id": "content",
+          "question": "Can you help organize the website content?",
+          "answer": "We can work through your services, page structure, and user journey together. The scope for writing, images, and other content will be agreed during the initial discussion."
+        },
+        {
+          "id": "languages",
+          "question": "Can you build a website in multiple languages?",
+          "answer": "Yes. We can plan language switching, content structure, and layouts around your audience. We will also agree on which pages need translation, how translation will be handled, and who will review it."
+        },
+        {
+          "id": "estimate",
+          "question": "How are cost and timing estimated?",
+          "answer": "We first discuss the features, pages, available content and integrations, then agree on the scope, the collaborators needed and an estimate. You are welcome to share a budget or target date at the start."
+        },
+        {
+          "id": "existing",
+          "question": "Can you help improve an existing website?",
+          "answer": "Yes, we can discuss what you would like to improve. Whether the current system is a good fit depends on the website and how it is used."
+        },
+        {
+          "id": "maintenance",
+          "question": "Can maintenance continue after handover?",
+          "answer": "Ongoing changes, maintenance responsibilities, and fees are agreed separately, so the arrangements after delivery are clear."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Start with a conversation",
+      "title": "Let’s talk about the step you want to improve.",
+      "description": "You do not need all the answers yet. Tell us what you do, who it is for, and where things get difficult. We will work through the next step together.",
+      "primaryCta": "Join the project discussion group",
+      "secondaryCta": "Copy the project brief template",
+      "groupUrl": "https://t.me/YOUR_GROUP_INVITE",
+      "groupLabel": "Shared Telegram group",
+      "groupNotice": "This is a shared group. Other members may see your messages. Start with a general outline and do not post passwords, API keys, or personal information.",
+      "groupActionHint": "The button opens a group invitation. You can then choose whether to join.",
+      "templateTitle": "Not sure what to say?",
+      "templateDescription": "Copy this short template, fill it in, and post it in the group when you are ready.",
+      "template": "What I do:\nWhat I would like to improve:\nWho will use it:\nCurrent website or references:\nTarget date / budget range (optional):",
+      "templateFields": [
+        "What I do",
+        "What I would like to improve",
+        "Who will use it",
+        "Current website or references",
+        "Target date / budget range (optional)"
+      ],
+      "copied": "Project brief template copied",
+      "copiedDescription": "Fill it in and post it in the group yourself. No message has been sent.",
+      "copyFailed": "Automatic copying was unavailable. Select the text below and copy it manually.",
+      "copyFallbackLabel": "Project brief template for manual copying",
+      "privacyNote": "Only include information you are comfortable sharing in the group."
+    },
+    "footer": {
+      "description": "Clear websites. Tools that feel easy to use.",
+      "backToTop": "Back to top",
+      "languageLabel": "Website language",
+      "copyright": "Rabbit Studio",
+      "groupLink": "Project discussion group",
+      "credit": "Websites · Tools · Workflows"
+    },
+    "states": {
+      "loading": "Loading",
+      "error": "This could not be completed right now. Please try again later.",
+      "unavailable": "No public access is available",
+      "close": "Close",
+      "retry": "Try again",
+      "selected": "Selected",
+      "languageChanged": "Language changed to English"
+    },
+    "team": {
+      "eyebrow": "Built together",
+      "title": "Design and engineering,\nstarting with the same question.",
+      "description": "We are a project studio where designers and engineers work together. From understanding your needs to designing interfaces and building features, we turn ideas into clear, usable websites and tools.",
+      "founder": {
+        "name": "Studio Lead",
+        "role": "Project direction and user experience",
+        "bio": [
+          "My projects span hospitality websites, multilingual user experiences, private reading tools, and workflows. Before choosing the technology, I want to understand the problem, who will use the result, and where things get difficult today.",
+          "I help make needs and priorities clear, working with designers and engineers to agree on the direction. I also care about everyday use, acceptance reviews, and ongoing maintenance, so the result stays understandable and useful after handover."
+        ],
+        "tags": [
+          "Understanding needs",
+          "User experience",
+          "Handover and maintenance"
+        ]
+      },
+      "functionLabel": "How we collaborate",
+      "functionDescription": "We work together across these functions to suit each project.",
+      "functions": [
+        {
+          "id": "design",
+          "entryType": "function",
+          "isPerson": false,
+          "name": "Design",
+          "description": "Shape brand, content, and interaction needs into clear interfaces."
+        },
+        {
+          "id": "engineering",
+          "entryType": "function",
+          "isPerson": false,
+          "name": "Engineering",
+          "description": "Build features, connect systems, and prepare for acceptance reviews and technical handover."
+        }
+      ],
+      "memberLabel": "Team members",
+      "note": "We arrange collaborators and responsibilities to suit each project.",
+      "engineer": {
+        "name": "Engineering partner",
+        "role": "Engineer",
+        "bio": null,
+        "tags": []
+      }
+    }
+  },
+  "ja": {
+    "locale": "ja",
+    "languageName": "日本語",
+    "brand": {
+      "name": "ラビットスタジオ",
+      "tagline": "デザインと開発が協働する制作スタジオ",
+      "homeLabel": "ラビットスタジオのホーム"
+    },
+    "metadata": {
+      "title": "ラビットスタジオ｜デザインと開発を、ひとつのチームで。",
+      "description": "主宰者、デザイナー、エンジニアが協力し、要件整理から多言語サイトやデジタルツールの制作まで、使いやすい形に仕上げます。",
+      "socialTitle": "ラビットスタジオ｜デザインと開発を、ひとつのチームで。",
+      "socialDescription": "主宰者、デザイナー、エンジニアが協力し、要件整理から多言語サイトやデジタルツールの制作まで、使いやすい形に仕上げます。"
+    },
+    "navigation": {
+      "services": "サービス",
+      "work": "制作例",
+      "process": "制作の流れ",
+      "faq": "よくある質問",
+      "contact": "相談する",
+      "languageLabel": "言語を切り替える",
+      "menuLabel": "メニューを開く",
+      "closeMenuLabel": "メニューを閉じる",
+      "primaryLabel": "メインメニュー",
+      "mobileLabel": "モバイルメニュー",
+      "team": "チーム"
+    },
+    "accessibility": {
+      "skipToContent": "本文へ移動",
+      "mainContent": "メインコンテンツ",
+      "sectionNavigation": "ページ内メニュー",
+      "externalLink": "外部サイトを開く",
+      "opensNewTab": "新しいタブで開きます",
+      "currentLanguage": "現在の言語",
+      "expandQuestion": "回答を表示",
+      "collapseQuestion": "回答を閉じる",
+      "backToTop": "ページの先頭へ",
+      "decorativePreview": "制作例のイメージ",
+      "contactGroupLink": "Telegram の相談グループに参加する（複数人のグループ・新しいタブで開きます）"
+    },
+    "hero": {
+      "eyebrow": "デザインと開発が協働する制作スタジオ",
+      "title": "伝わるサイト。\n使いやすいツール。",
+      "description": "デザインと開発の力を合わせて、サービスを伝えるサイト、日々の仕事を整理するツール、繰り返し作業を減らす仕組みをつくります。まずは解決したいことを整理し、一歩ずつ形にしていきます。",
+      "primaryCta": "サービスを見る",
+      "secondaryCta": "制作例を見る",
+      "note": "詳しい仕様が決まっていなくても大丈夫。改善したいことを一つ教えてください。",
+      "highlights": [
+        "使う人の目的から考える",
+        "スマートフォンとキーボード操作に配慮",
+        "多言語対応も一緒に設計"
+      ],
+      "visualLabel": "要望を整理し、わかりやすく使える画面へ",
+      "visualSteps": [
+        "要望を整理",
+        "操作を設計",
+        "ツールを制作"
+      ],
+      "visualCaption": "どの場面でも、次の一歩がわかるように。"
+    },
+    "services": {
+      "eyebrow": "やりたいことから始める",
+      "title": "どんなことを改善したいですか？",
+      "description": "技術を先に選ぶ必要はありません。使う人が何をしたいのか、そこから考えます。",
+      "items": [
+        {
+          "id": "websites",
+          "number": "01",
+          "title": "サービスの魅力を伝えたい",
+          "description": "サービス、制作例、連絡先をわかりやすく整理。初めて訪れた人が、次に何をすればよいか迷わないサイトに。",
+          "deliverables": [
+            "企業・サービスサイト",
+            "ポートフォリオ・紹介ページ",
+            "多言語サイト"
+          ],
+          "example": "新しいサイトの立ち上げや、今あるサイトの情報整理に。",
+          "cta": "サイトの制作例を見る"
+        },
+        {
+          "id": "tools",
+          "number": "02",
+          "title": "日々の仕事を管理しやすくしたい",
+          "description": "散らばった情報をまとめて、検索・更新・進捗確認をしやすくします。",
+          "deliverables": [
+            "管理画面",
+            "データダッシュボード",
+            "コンテンツ・検索ツール"
+          ],
+          "example": "情報があちこちにある、いつもの操作に手間がかかるときに。",
+          "cta": "ツールの制作例を見る"
+        },
+        {
+          "id": "automation",
+          "number": "03",
+          "title": "繰り返し作業を減らしたい",
+          "description": "毎回行っている手順を整理し、ツールに任せられる部分を見つけます。",
+          "deliverables": [
+            "メッセージボット",
+            "通知・業務フロー",
+            "データ整理・システム連携"
+          ],
+          "example": "データの転記、手動の連絡、複数ツールの行き来が多いときに。",
+          "cta": "今の業務について相談する"
+        }
+      ],
+      "unsureTitle": "どこから始めればよいかわからないときは",
+      "unsureDescription": "今のやり方と、一番時間がかかる作業を教えてください。そこから相談を始められます。",
+      "unsureCta": "相談する"
+    },
+    "work": {
+      "eyebrow": "制作例",
+      "title": "実際につくったものをご紹介します。",
+      "description": "サービスサイト、個人向けコンテンツツール、インタラクティブな作品。それぞれ異なる使い方から生まれたプロジェクトです。",
+      "publicLabel": "公開サイト",
+      "privateLabel": "公開デモなし",
+      "independentLabel": "自主制作",
+      "aboutLabel": "作品について",
+      "focusLabel": "テーマ",
+      "visitLabel": "サイトを見る",
+      "discussLabel": "似た内容を相談する",
+      "previewLabel": "コンセプト図です。実際の製品画面ではありません。",
+      "items": [
+        {
+          "id": "seaside-stay",
+          "title": "Seaside Stay",
+          "subtitle": "海辺の宿泊施設サイト",
+          "category": "サービスサイト",
+          "status": "公開サイト",
+          "description": "宿泊サービスをテーマにしたウェブサイト。サービスやコンテンツの見せ方を、公開ページでご覧いただけます。",
+          "focus": [
+            "サービス紹介",
+            "サイトのコンテンツ",
+            "閲覧体験"
+          ],
+          "projectType": "公開サイトの制作例",
+          "url": "https://stay.example.com",
+          "cta": "サイトを見る",
+          "secondaryCta": "似た内容を相談する",
+          "imageAlt": "宿泊施設サイト Seaside Stay のプレビュー",
+          "illustrationAlt": "宿泊情報と風景カードを使ったサイトのコンセプト図"
+        },
+        {
+          "id": "private-reading-room",
+          "title": "プライベート読書室",
+          "subtitle": "個人向けコンテンツツール",
+          "category": "個人向けコンテンツツール",
+          "status": "公開デモなし",
+          "description": "個人のコンテンツと読書体験を中心にしたツール。コンテンツ管理や専用の作業スペースを考える際の参考例です。",
+          "focus": [
+            "個人のコンテンツ",
+            "読書体験",
+            "ツールの画面設計"
+          ],
+          "projectType": "ツール制作",
+          "url": null,
+          "cta": "似た内容を相談する",
+          "secondaryCta": "似た内容を相談する",
+          "imageAlt": "プライベート読書室のコンテンツツールのプレビュー",
+          "illustrationAlt": "読書リストと本文欄を使った個人向けコンテンツツールのコンセプト図"
+        },
+        {
+          "id": "luma-garden",
+          "title": "ルマガーデン",
+          "subtitle": "オフラインで楽しむ音の体験",
+          "category": "音のインタラクティブ作品",
+          "status": "公開デモなし",
+          "description": "オフラインで動く自主制作の音の作品。音、視覚表現、操作の関係を探るプロジェクトです。",
+          "focus": [
+            "オフライン利用",
+            "音とのインタラクション",
+            "視覚表現"
+          ],
+          "projectType": "自主制作",
+          "url": null,
+          "cta": "体験づくりを相談する",
+          "secondaryCta": "体験づくりを相談する",
+          "imageAlt": "ルマガーデンの音の体験のプレビュー",
+          "illustrationAlt": "光の点と音の波で表したインタラクティブ作品のコンセプト図"
+        }
+      ],
+      "note": "公開デモのない作品については、ご自身の利用場面からご相談いただけます。"
+    },
+    "approach": {
+      "eyebrow": "使い心地を、細部まで",
+      "title": "次に何をすればよいか。\nその理由まで、わかるように。",
+      "items": [
+        {
+          "title": "情報をわかりやすく伝える",
+          "description": "必要な情報が見つかり、何ができるか自然にわかる構成を考えます。"
+        },
+        {
+          "title": "無理なく操作できるようにする",
+          "description": "スマートフォン、キーボード操作、わかりやすい反応を大切にします。"
+        },
+        {
+          "title": "どの言語でも使いやすくする",
+          "description": "文章、レイアウト、言語の切り替え、操作メッセージをまとめて設計します。"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "制作の流れ",
+      "title": "まだ曖昧なアイデアを、\n一歩ずつ具体的に。",
+      "description": "要望と制作範囲を一緒に確認し、デザインと開発が連携して進めます。合意したタイミングで進捗を共有します。",
+      "steps": [
+        {
+          "number": "01",
+          "title": "今の状況を伺います",
+          "description": "誰に使ってほしいか、今はどうしているか、何を一番改善したいかを教えてください。"
+        },
+        {
+          "number": "02",
+          "title": "制作範囲を決めます",
+          "description": "必要な機能、コンテンツ、予算、日程を整理し、まず何をつくるか決めます。"
+        },
+        {
+          "number": "03",
+          "title": "方向性を確認して制作します",
+          "description": "ページ構成や操作の流れで方向性を確認し、デザイナーとエンジニアが協働して制作します。合意したタイミングで成果物を一緒に確認します。"
+        },
+        {
+          "number": "04",
+          "title": "確認してお渡しします",
+          "description": "合意した項目に沿って成果物を確認し、利用や保守に必要な情報を整理します。"
+        }
+      ],
+      "note": "費用、納品内容、納品後の保守については、開始前に確認します。"
+    },
+    "faq": {
+      "eyebrow": "よくある質問",
+      "title": "気になることを、先に。",
+      "description": "ご相談前によくある疑問をまとめました。",
+      "items": [
+        {
+          "id": "starting",
+          "question": "まだ考えがまとまっていなくても相談できますか？",
+          "answer": "はい。お仕事の内容、今の進め方、一番困っていることを教えてください。技術的な仕様書は必要ありません。"
+        },
+        {
+          "id": "content",
+          "question": "サイトの内容整理も相談できますか？",
+          "answer": "サービスの整理、ページ構成、使う人の動線を一緒に考えられます。文章や画像などの制作範囲は、相談時に確認します。"
+        },
+        {
+          "id": "languages",
+          "question": "多言語のサイトをつくれますか？",
+          "answer": "はい。対象となる利用者に合わせて、言語の切り替え、内容の構成、レイアウトを設計します。翻訳するページ、翻訳方法、内容を確認する担当者も事前に決めます。"
+        },
+        {
+          "id": "estimate",
+          "question": "費用と期間はどう決まりますか？",
+          "answer": "必要な機能やページ、素材の準備状況、外部サービスとの連携を確認してから、範囲と見積もりをお伝えします。予算や公開希望日があれば、最初にお知らせください。"
+        },
+        {
+          "id": "existing",
+          "question": "既存のサイトの改善も相談できますか？",
+          "answer": "はい。まずは改善したい点をお聞かせください。今の仕組みをそのまま使えるかは、サイトの状態と使い方を確認して判断します。"
+        },
+        {
+          "id": "maintenance",
+          "question": "納品後の保守も依頼できますか？",
+          "answer": "追加の変更、保守の範囲、費用は別途確認します。納品後の役割や対応範囲が明確になるように決めていきます。"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "まずは話してみる",
+      "title": "改善したい、その一歩を一緒に考えましょう。",
+      "description": "全部決まっていなくても大丈夫です。何をしているか、誰に使ってほしいか、どこで困っているかを教えてください。次の一歩を一緒に整理します。",
+      "primaryCta": "相談グループに参加する",
+      "secondaryCta": "相談用テンプレートをコピー",
+      "groupUrl": "https://t.me/YOUR_GROUP_INVITE",
+      "groupLabel": "複数人の Telegram グループ",
+      "groupNotice": "このグループでは、ほかの参加者にもメッセージが見える場合があります。まずは概要のみ共有し、パスワード、API キー、個人情報は投稿しないでください。",
+      "groupActionHint": "ボタンを押すと招待ページが開きます。参加するかどうかは、そのページで選べます。",
+      "templateTitle": "何を書けばよいか迷ったら",
+      "templateDescription": "この短いテンプレートをコピーして記入し、準備ができたらご自身でグループに投稿してください。",
+      "template": "取り組んでいること：\n改善したいこと：\n主に使う人：\n現在のサイト・参考例：\n希望時期・予算の目安（任意）：",
+      "templateFields": [
+        "取り組んでいること",
+        "改善したいこと",
+        "主に使う人",
+        "現在のサイト・参考例",
+        "希望時期・予算の目安（任意）"
+      ],
+      "copied": "相談用テンプレートをコピーしました",
+      "copiedDescription": "記入後、ご自身でグループに投稿してください。メッセージは送信されていません。",
+      "copyFailed": "自動でコピーできませんでした。下の文章を選択し、手動でコピーしてください。",
+      "copyFallbackLabel": "手動でコピーできる相談用テンプレート",
+      "privacyNote": "グループ内で共有してもよい情報だけをご記入ください。"
+    },
+    "footer": {
+      "description": "伝わるサイト。使いやすいツール。",
+      "backToTop": "先頭へ戻る",
+      "languageLabel": "サイトの言語",
+      "copyright": "ラビットスタジオ",
+      "groupLink": "相談グループ",
+      "credit": "ウェブサイト・ツール・業務フロー"
+    },
+    "states": {
+      "loading": "読み込み中",
+      "error": "現在、処理を完了できません。時間をおいてもう一度お試しください。",
+      "unavailable": "公開ページはありません",
+      "close": "閉じる",
+      "retry": "もう一度試す",
+      "selected": "選択済み",
+      "languageChanged": "日本語に切り替えました"
+    },
+    "team": {
+      "eyebrow": "一緒に、よいものをつくる",
+      "title": "デザインも、開発も。\n同じ課題から考える。",
+      "description": "私たちは、デザイナーとエンジニアが協働する制作スタジオです。要望の整理から画面設計、機能の実装まで、伝わりやすく使いやすいサイトやツールを一緒につくります。",
+      "founder": {
+        "name": "スタジオ代表",
+        "role": "企画・進行と体験設計",
+        "bio": [
+          "宿泊施設のサイト、多言語のユーザー体験、個人向けの読書ツール、業務フローなどのプロジェクトに携わっています。技術を選ぶ前に、何を解決したいのか、誰が使うのか、今どこで困っているのかを大切にしています。",
+          "ご相談の内容と優先順位を整理し、デザイナーやエンジニアと方向性を確認する役割を担います。日々の使いやすさ、検収、納品後の保守にも目を向け、完成後もわかりやすく使えるものを目指します。"
+        ],
+        "tags": [
+          "要望の整理",
+          "ユーザー体験",
+          "納品と保守"
+        ]
+      },
+      "functionLabel": "制作で担う役割",
+      "functionDescription": "プロジェクトに合わせて、以下の役割で連携します。",
+      "functions": [
+        {
+          "id": "design",
+          "entryType": "function",
+          "isPerson": false,
+          "name": "デザイン",
+          "description": "ブランド、コンテンツ、操作の要望を整理し、わかりやすい画面にします。"
+        },
+        {
+          "id": "engineering",
+          "entryType": "function",
+          "isPerson": false,
+          "name": "開発",
+          "description": "機能の実装やシステム連携を行い、検収と技術面の引き継ぎに必要な情報を整えます。"
+        }
+      ],
+      "memberLabel": "メンバー",
+      "note": "プロジェクトの内容に合わせて、協力するメンバーと役割を調整します。",
+      "engineer": {
+        "name": "エンジニア",
+        "role": "エンジニア",
+        "bio": null,
+        "tags": []
+      }
+    }
+  },
+  "zh-CN": {
+    "locale": "zh-CN",
+    "languageName": "简体中文",
+    "brand": {
+      "name": "兔子接案所",
+      "tagline": "设计与工程协作的项目工作室",
+      "homeLabel": "兔子接案所首页"
+    },
+    "metadata": {
+      "title": "兔子接案所｜设计与工程，一起完成",
+      "description": "由主理人、设计师与工程师协作，从需求梳理、多语言网站到数字工具，一起把想法做成清晰好用的成果。",
+      "socialTitle": "兔子接案所｜设计与工程，一起完成",
+      "socialDescription": "由主理人、设计师与工程师协作，从需求梳理、多语言网站到数字工具，一起把想法做成清晰好用的成果。"
+    },
+    "navigation": {
+      "services": "服务",
+      "work": "作品",
+      "process": "合作流程",
+      "faq": "常见问题",
+      "contact": "聊聊需求",
+      "languageLabel": "切换语言",
+      "menuLabel": "打开导航菜单",
+      "closeMenuLabel": "关闭导航菜单",
+      "primaryLabel": "主导航",
+      "mobileLabel": "手机导航",
+      "team": "合作伙伴"
+    },
+    "accessibility": {
+      "skipToContent": "跳到主要内容",
+      "mainContent": "主要内容",
+      "sectionNavigation": "页面分区导航",
+      "externalLink": "打开外部网站",
+      "opensNewTab": "在新标签页打开",
+      "currentLanguage": "当前语言",
+      "expandQuestion": "展开回答",
+      "collapseQuestion": "收起回答",
+      "backToTop": "返回页面顶部",
+      "decorativePreview": "作品示意图",
+      "contactGroupLink": "加入 Telegram 需求讨论群（多人群组，在新标签页打开）"
+    },
+    "hero": {
+      "eyebrow": "设计与工程协作的项目工作室",
+      "title": "好理解的网站，\n好操作的工具。",
+      "description": "我们结合设计与工程，打造介绍服务的网站、管理日常工作的工具，以及减少重复操作的流程。先一起梳理想解决的问题，再把每一步做清楚。",
+      "primaryCta": "看看能做什么",
+      "secondaryCta": "浏览作品",
+      "note": "还没有完整的需求说明也没关系，先从你想改善的一件事开始。",
+      "highlights": [
+        "从用户需求开始",
+        "重视手机与键盘操作",
+        "同步规划多语言体验"
+      ],
+      "visualLabel": "从需求到清楚易用的界面",
+      "visualSteps": [
+        "梳理需求",
+        "规划操作",
+        "做成工具"
+      ],
+      "visualCaption": "让每一步，都有清楚的下一步。"
+    },
+    "services": {
+      "eyebrow": "从你的需求出发",
+      "title": "你现在最想改善什么？",
+      "description": "不需要先选技术。从你希望用户完成的事情开始。",
+      "items": [
+        {
+          "id": "websites",
+          "number": "01",
+          "title": "让客户看懂你的服务",
+          "description": "把服务内容、作品与联系方式整理清楚，让第一次来的人知道下一步怎么做。",
+          "deliverables": [
+            "品牌与服务网站",
+            "作品集与介绍页",
+            "多语言网站"
+          ],
+          "example": "适合：想建立线上门面，或重新梳理现有网站。",
+          "cta": "看看网站作品"
+        },
+        {
+          "id": "tools",
+          "number": "02",
+          "title": "让日常工作更好管理",
+          "description": "把分散的信息集中起来，让查询、更新与跟进更顺手。",
+          "deliverables": [
+            "管理后台",
+            "数据看板",
+            "内容与查询工具"
+          ],
+          "example": "适合：数据散落各处，或日常操作需要太多步骤。",
+          "cta": "看看工具作品"
+        },
+        {
+          "id": "automation",
+          "number": "03",
+          "title": "让重复工作少一点",
+          "description": "梳理每次都在做的步骤，找出适合交给工具处理的部分。",
+          "deliverables": [
+            "消息机器人",
+            "通知与工作流程",
+            "数据整理与系统集成"
+          ],
+          "example": "适合：经常复制数据、手动通知，或在不同工具之间来回切换。",
+          "cta": "聊聊现在的流程"
+        }
+      ],
+      "unsureTitle": "不知道该从哪里开始？",
+      "unsureDescription": "描述你现在怎么做，以及哪一步最花时间，就能开始讨论。",
+      "unsureCta": "聊聊需求"
+    },
+    "work": {
+      "eyebrow": "精选作品",
+      "title": "看看实际做过的东西。",
+      "description": "从网站到私人内容工具，再到互动作品。每件作品都从不同的使用场景出发。",
+      "publicLabel": "可公开浏览",
+      "privateLabel": "暂无公开试用",
+      "independentLabel": "自主作品",
+      "aboutLabel": "作品介绍",
+      "focusLabel": "作品方向",
+      "visitLabel": "打开作品网站",
+      "discussLabel": "聊聊类似需求",
+      "previewLabel": "概念示意，并非实际产品截图",
+      "items": [
+        {
+          "id": "seaside-stay",
+          "title": "Seaside Stay",
+          "subtitle": "海滨住宿网站",
+          "category": "服务网站",
+          "status": "可公开浏览",
+          "description": "以住宿服务为主题的网站作品。通过公开页面，了解服务介绍与内容呈现的方式。",
+          "focus": [
+            "服务介绍",
+            "网站内容",
+            "浏览体验"
+          ],
+          "projectType": "公开网站作品",
+          "url": "https://stay.example.com",
+          "cta": "打开作品网站",
+          "secondaryCta": "聊聊类似需求",
+          "imageAlt": "Seaside Stay 住宿网站的作品预览",
+          "illustrationAlt": "以住宿介绍与风景卡片呈现的网站概念示意"
+        },
+        {
+          "id": "private-reading-room",
+          "title": "私人阅读室",
+          "subtitle": "私人内容工具",
+          "category": "私人内容工具",
+          "status": "暂无公开试用",
+          "description": "以私人内容与阅读场景为核心的工具项目。可作为内容工具与专属工作空间的讨论起点。",
+          "focus": [
+            "私人内容",
+            "阅读场景",
+            "工具界面"
+          ],
+          "projectType": "工具项目",
+          "url": null,
+          "cta": "聊聊类似需求",
+          "secondaryCta": "聊聊类似需求",
+          "imageAlt": "私人阅读室内容工具的作品预览",
+          "illustrationAlt": "以书目与阅读区域呈现的私人内容工具概念示意"
+        },
+        {
+          "id": "luma-garden",
+          "title": "微光野境",
+          "subtitle": "离线声音互动体验",
+          "category": "声音互动作品",
+          "status": "暂无公开试用",
+          "description": "自主制作的离线声音互动作品，探索声音、视觉与操作之间的关系。",
+          "focus": [
+            "离线使用",
+            "声音互动",
+            "视觉探索"
+          ],
+          "projectType": "自主作品",
+          "url": null,
+          "cta": "聊聊互动体验",
+          "secondaryCta": "聊聊互动体验",
+          "imageAlt": "微光野境声音互动作品的预览",
+          "illustrationAlt": "以光点与声波呈现的声音互动概念示意"
+        }
+      ],
+      "note": "没有公开试用入口的作品，可以先从你的使用场景聊起。"
+    },
+    "approach": {
+      "eyebrow": "把体验放进每个细节",
+      "title": "让人知道下一步，\n也知道为什么。",
+      "items": [
+        {
+          "title": "先把信息说清楚",
+          "description": "让用户快速找到需要的内容，理解可以做什么。"
+        },
+        {
+          "title": "让操作自然顺手",
+          "description": "重视手机、键盘操作与清楚的界面反馈。"
+        },
+        {
+          "title": "让不同语言都好用",
+          "description": "把文字、排版、切换与提示一起纳入多语言规划。"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "合作流程",
+      "title": "把还不确定的想法，\n一步步说清楚。",
+      "description": "我们先一起确认需求和范围，再由设计与工程协作推进，在约定的时间点检查进度。",
+      "steps": [
+        {
+          "number": "01",
+          "title": "先说说你的情况",
+          "description": "你想服务谁、目前怎么做，以及最想改善什么。"
+        },
+        {
+          "number": "02",
+          "title": "一起确认范围",
+          "description": "梳理必要功能、内容需求、预算与时间安排，再决定先完成哪些事情。"
+        },
+        {
+          "number": "03",
+          "title": "确认方向，再进入制作",
+          "description": "通过页面与操作流程确认方向，再由设计师与工程师协作制作，在约定的时间点一起检查成果。"
+        },
+        {
+          "number": "04",
+          "title": "验收与交接",
+          "description": "按约定项目检查成果，整理使用与维护所需的信息。"
+        }
+      ],
+      "note": "费用、交付内容与后续维护方式，都会在开始前确认。"
+    },
+    "faq": {
+      "eyebrow": "常见问题",
+      "title": "你可能正在想。",
+      "description": "先把合作前常遇到的疑问说清楚。",
+      "items": [
+        {
+          "id": "starting",
+          "question": "还没有完整想法，也可以咨询吗？",
+          "answer": "可以。先描述你的业务、目前的做法，以及最困扰的一件事。不需要提前写好技术需求文档。"
+        },
+        {
+          "id": "content",
+          "question": "可以帮忙整理网站内容吗？",
+          "answer": "可以一起梳理服务、页面顺序与用户路径。文案、图片与其他素材的制作范围，会在需求讨论时确认。"
+        },
+        {
+          "id": "languages",
+          "question": "可以做不同语言的网站吗？",
+          "answer": "可以。会根据受众规划语言切换、内容结构与页面排版，并确认各语言需要覆盖的页面、翻译方式与审核责任。"
+        },
+        {
+          "id": "estimate",
+          "question": "费用与时间怎么估算？",
+          "answer": "需要先了解功能、页面、素材准备情况与系统集成需求，再给出范围和估算。如果有预算或上线时间，也可以一开始就提出。"
+        },
+        {
+          "id": "existing",
+          "question": "已有网站，也能帮忙改善吗？",
+          "answer": "可以先讨论想改善的地方。是否适合沿用现有系统，需要了解当前网站与使用方式后再确认。"
+        },
+        {
+          "id": "maintenance",
+          "question": "完成后可以继续维护吗？",
+          "answer": "后续修改、维护内容与费用会另行确认，让交付后的责任与安排清楚。"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "从一段对话开始",
+      "title": "一起聊聊，你想改善的那一步。",
+      "description": "不用先把所有事情想清楚。告诉我们你在做什么、希望谁使用，以及现在卡在哪里，我们一起梳理下一步。",
+      "primaryCta": "加入需求讨论群",
+      "secondaryCta": "复制需求模板",
+      "groupUrl": "https://t.me/YOUR_GROUP_INVITE",
+      "groupLabel": "Telegram 多人群组",
+      "groupNotice": "这是多人群组，其他成员可能看到你的消息。先分享需求概况即可，请勿发布密码、密钥或个人信息。",
+      "groupActionHint": "点击按钮会打开群组邀请页，你可以自行决定是否加入。",
+      "templateTitle": "不知道怎么开头？",
+      "templateDescription": "复制这份简短模板，填好后自行发到群里。",
+      "template": "我正在做：\n希望改善的事情：\n主要用户是：\n现有网站或参考示例：\n希望完成的时间／预算范围（可选）：",
+      "templateFields": [
+        "我正在做",
+        "希望改善的事情",
+        "主要用户是",
+        "现有网站或参考示例",
+        "希望完成的时间／预算范围（可选）"
+      ],
+      "copied": "需求模板已复制",
+      "copiedDescription": "填好后，请自行发到群里。这个操作不会发送消息。",
+      "copyFailed": "无法自动复制，请选中下方文字手动复制。",
+      "copyFallbackLabel": "可手动选中的需求模板",
+      "privacyNote": "请只提供你愿意在群里分享的信息。"
+    },
+    "footer": {
+      "description": "让网站说清楚，让工具好使用。",
+      "backToTop": "返回顶部",
+      "languageLabel": "网站语言",
+      "copyright": "兔子接案所",
+      "groupLink": "需求讨论群",
+      "credit": "网站・工具・工作流程"
+    },
+    "states": {
+      "loading": "加载中",
+      "error": "暂时无法完成，请稍后重试。",
+      "unavailable": "暂无公开入口",
+      "close": "关闭",
+      "retry": "重试",
+      "selected": "已选中",
+      "languageChanged": "已切换为简体中文"
+    },
+    "team": {
+      "eyebrow": "一起把事情做好",
+      "title": "设计与工程，\n从同一个问题开始。",
+      "description": "我们是一个由设计师与工程师协作的项目团队。从需求梳理、界面设计到功能实现，一起把想法做成清楚、好用的网站与工具。",
+      "founder": {
+        "name": "主理人",
+        "role": "需求规划与产品体验",
+        "bio": [
+          "我参与的项目涵盖旅宿网站、多语言用户体验、私人阅读工具与工作流程。我习惯先了解你想解决什么、谁会使用，以及现在卡在哪一步，再梳理合适的做法。",
+          "在合作中，我负责把需求和优先级说清楚，与设计师、工程师一起确认方向。我也重视实际操作、验收与后续维护，让作品完成后依然容易理解和使用。"
+        ],
+        "tags": [
+          "需求梳理",
+          "用户体验",
+          "交付与维护"
+        ]
+      },
+      "functionLabel": "协作职能",
+      "functionDescription": "团队根据项目需求，协作完成以下工作。",
+      "functions": [
+        {
+          "id": "design",
+          "entryType": "function",
+          "isPerson": false,
+          "name": "设计协作",
+          "description": "把品牌、内容与操作需求整理成清楚的界面。"
+        },
+        {
+          "id": "engineering",
+          "entryType": "function",
+          "isPerson": false,
+          "name": "工程协作",
+          "description": "实现功能、对接系统，整理验收与技术交接所需的信息。"
+        }
+      ],
+      "memberLabel": "团队成员",
+      "note": "我们会根据项目需求，安排合适的合作成员与分工。",
+      "engineer": {
+        "name": "工程伙伴",
+        "role": "工程师",
+        "bio": null,
+        "tags": []
+      }
+    }
+  }
+}

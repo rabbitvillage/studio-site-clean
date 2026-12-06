@@ -1,0 +1,12 @@
+# Publish the runtime export only; preserve unused originals locally.
+**/*.map
+**/*.ts
+**/*.tsx
+**/*.md
+**/.env*
+.vite/
+favicon.svg
+file.svg
+globe.svg
+window.svg
+brand/rabbit-master.png

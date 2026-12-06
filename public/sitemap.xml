@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://studio.example.com/zh-TW/</loc></url>
+  <url><loc>https://studio.example.com/zh-CN/</loc></url>
+  <url><loc>https://studio.example.com/en/</loc></url>
+  <url><loc>https://studio.example.com/ja/</loc></url>
+</urlset>

@@ -1,0 +1,16 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "rabbit-studio-site",
+  "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID_HERE",
+  "compatibility_date": "2026-10-02",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "studio.example.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "../dist/client",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
